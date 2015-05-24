@@ -118,3 +118,19 @@ weights to get the hidden layer errors. For example if neuron A is connected as 
      Again, the factor _“Output (1 - Output)”_ is present because of the sigmoid squashing function. 
 
 5. Having obtained the Error for the hidden layer neurons now proceed as in stage 3 to change the hidden layer weights. By 1. repeating this method we can train a network of any number of layers. 
+
+Simply this learning algorithm works like this..
+
+### The Learning algorithm
+
+The BPN learns during a training epoch(iterations), you will probably go through several epochs before the network has sufficiently learnt to handle all the data you’ve provided it and the end result is satisfactory. A training epoch is described below:
+
+For each input entry in the training data set:
+
+* feed input data in (feed forward)
+* check output against desired value and feed back error (back-propagate)
+
+Where back-propagation consists of :
+
+* calculate error gradients
+* update weights
