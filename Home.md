@@ -29,6 +29,6 @@ weights to get the hidden layer errors. For example if neuron A is connected as 
 
      **Error<sub>A</sub> = Output<sub>A</sub>(1 - Output<sub>A</sub>)(Error<sub>B</sub> W<sub>AB</sub> + Error<sub>C</sub> W<sub>AC</sub>)**
 
-     Again, the factor _“Output (1 - Output)” _is present because of the sigmoid squashing function. 
+     Again, the factor _“Output (1 - Output)”_ is present because of the sigmoid squashing function. 
 
 5. Having obtained the Error for the hidden layer neurons now proceed as in stage 3 to change the hidden layer weights. By 1. repeating this method we can train a network of any number of layers. 
