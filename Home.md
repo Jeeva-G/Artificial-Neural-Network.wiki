@@ -5,3 +5,30 @@ Let's do an example with an actual network to see how the process works. We’ll
 ![Fig](https://github.com/Jeeva-G/Artificial-Neural-Network/blob/master/NN_diag.png). 
                    
 **Figure -** _a single connection learning in a Back Propagation network._
+
+The connection we’re interested in is between neuron A (a hidden layer neuron) and neuron B (an output neuron)
+and has the weight W<sub>AB</sub>. The diagram also shows another connection, between neuron A and C, but we’ll return to that later. The algorithm works like this: 
+
+1. First apply the inputs to the network and work out the output – remember this initial output could be anything, as the initial weights were random numbers. 
+
+2. Next work out the error for neuron B. The error is _What you want – What you actually get_, in other words: 
+
+      **Error<sub>B</sub> = Output<sub>B</sub>(1-Output<sub>B</sub>)(Target<sub>B</sub> – Output<sub>B</sub>)**
+ 
+     The _“Output(1-Output)”_ term is necessary in the equation because of the Sigmoid Function – if we were only using a threshold neuron it would just be _(Target – Output)_. 
+
+3. Change the weight. Let _W<sup>+</sup><sub>AB</sub>_ be the new (trained) weight and _W<sub>AB</sub>_ be the initial weight. 
+
+     **W<sup>+</sup><sub>AB</sub> = W<sub>AB</sub> + (Error<sub>B</sub> x Output<sub>A</sub>)**
+
+     Notice that it is the output of the connecting neuron (neuron A) we use (not B). We update all the weights in the output layer in this way. 
+
+4. Calculate the Errors for the hidden layer neurons. Unlike the output layer we can’t calculate these directly
+(because we don’t have a Target), so we Back Propagate them from the output layer (hence the name of the algorithm). This is done by taking the Errors from the output neurons and running them back through the 
+weights to get the hidden layer errors. For example if neuron A is connected as shown to B and C then we take the errors from B and C to generate an error for A. 
+
+     **Error<sub>A</sub> = Output<sub>A</sub>(1 - Output<sub>A</sub>)(Error<sub>B</sub> W<sub>AB</sub> + Error<sub>C</sub> W<sub>AC</sub>)**
+
+     Again, the factor _“Output (1 - Output)” _is present because of the sigmoid squashing function. 
+
+5. Having obtained the Error for the hidden layer neurons now proceed as in stage 3 to change the hidden layer weights. By 1. repeating this method we can train a network of any number of layers. 
