@@ -119,7 +119,7 @@ weights to get the hidden layer errors. For example if neuron A is connected as 
 
 5. Having obtained the Error for the hidden layer neurons now proceed as in stage 3 to change the hidden layer weights. By 1. repeating this method we can train a network of any number of layers. 
 
-Simply this learning algorithm works like this..
+**_Simply this learning algorithm works like this.._**
 
 ### The Learning algorithm
 
