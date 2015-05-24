@@ -21,11 +21,22 @@ The basic building block of a NN is the neuron. The basic neuron is consists of 
 
 Note: _perceptron – neuron that classifies its inputs into one of two categories, basically the output of a neuron is clamped to either 1 or 0._
 
-![Fig1](https://github.com/Jeeva-G/Artificial-Neural-Network/blob/master/perceptron.png). 
+   
+   ![Fig1](https://github.com/Jeeva-G/Artificial-Neural-Network/blob/master/perceptron.jpg). 
+
+The black box section of the neuron consists of an activation function F(X), in our case its F(wSum – T) where wSum is the weighted sum of the inputs and T is a threshold or bias value. We’ll come back to the threshold value just now. The weights are initialized to some small random values and during training get updated. The weighted sum (wSum) is given below.
+
+   ![Fig2](https://github.com/Jeeva-G/Artificial-Neural-Network/blob/master/wsum.jpg). 
+
+Now for the function F, there are various functions that can be used for F; the most common ones include the step function and the sigmoid function. We will be using the sigmoid function in our BPN as its again the classical activation function. The sigmoid function and its derivative are defined as:
+
+   ![Fig3](https://github.com/Jeeva-G/Artificial-Neural-Network/blob/master/sigmoid.jpg).
+
+Note: _Now its very important to realize that the sigmoid function can never return a 0 or a 1 due to its asymptopic nature. So often its a good idea to treat values over 0.9 as 1 and under 0.1 as 0._
 
 Let's do an example with an actual network to see how the process works. We’ll just look at one connection initially, between a neuron in the output layer and one in the hidden layer.
 
-![Fig2](https://github.com/Jeeva-G/Artificial-Neural-Network/blob/master/NN_diag.png). 
+![Fig4](https://github.com/Jeeva-G/Artificial-Neural-Network/blob/master/NN_diag.png). 
                    
 **Figure -** _a single connection learning in a Back Propagation network._
 
