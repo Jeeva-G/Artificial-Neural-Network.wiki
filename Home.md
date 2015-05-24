@@ -1,5 +1,22 @@
 ## Welcome to the Artificial-Neural-Network wiki!
 
+**NNs** - one of the most powerful learning algorithms
+
+Here we focus on application of NNs for classification problems.
+
+_There are two types of classifications,_
+    
+**Binary classification**
+* 1 output (0 or 1)
+* So single output node - value is going to be a real number
+* _k = 1_, k is the number of nodes in output layer
+
+**Multi-class classification**
+* _k_ distinct classifications
+* Typically k is greater than or equal to three
+* If only two just go for binary
+* _k_ number of nodes in the output layer
+
 Let's do an example with an actual network to see how the process works. We’ll just look at one connection initially, between a neuron in the output layer and one in the hidden layer.
 
 ![Fig](https://github.com/Jeeva-G/Artificial-Neural-Network/blob/master/NN_diag.png). 
