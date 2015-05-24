@@ -21,11 +21,11 @@ The basic building block of a NN is the neuron. The basic neuron is consists of 
 
 Note: _perceptron – neuron that classifies its inputs into one of two categories, basically the output of a neuron is clamped to either 1 or 0._
 
-![Fig](https://github.com/Jeeva-G/Artificial-Neural-Network/blob/master/perceptron.png). 
+![Fig1](https://github.com/Jeeva-G/Artificial-Neural-Network/blob/master/perceptron.png). 
 
 Let's do an example with an actual network to see how the process works. We’ll just look at one connection initially, between a neuron in the output layer and one in the hidden layer.
 
-![Fig](https://github.com/Jeeva-G/Artificial-Neural-Network/blob/master/NN_diag.png). 
+![Fig2](https://github.com/Jeeva-G/Artificial-Neural-Network/blob/master/NN_diag.png). 
                    
 **Figure -** _a single connection learning in a Back Propagation network._
 
